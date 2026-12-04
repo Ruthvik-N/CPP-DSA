@@ -3,7 +3,7 @@
 # include <string>
 using namespace std;
 
-void helper(vector<vector<int>> &mat, int r , int c , string path , vector<string>& ans ){
+void helper(vector<vector<int>> &mat, int r , int c , string path , vector<string>& ans ){      //Overall Time Complexity --> O[4^(n^2)]
      if (r < 0 || c < 0 || r >= mat.size() || c >= mat.size() || mat[r][c] == 0 || mat[r][c] == -1)  return;
 
      if(r == mat.size()-1 && c == mat.size()-1){
