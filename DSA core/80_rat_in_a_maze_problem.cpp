@@ -11,14 +11,14 @@ void helper(vector<vector<int>> &mat, int r , int c , string path , vector<strin
         return;
      }
      
-    mat[r][c] == -1; 
+    mat[r][c] = -1; 
 
     helper(mat,r+1,c, path+"D" ,ans);
     helper(mat,r-1,c, path+"U" ,ans);
     helper(mat,r,c-1, path+"L" ,ans);
     helper(mat,r,c+1, path+"R" ,ans);
     
-    mat[r][c] == 1;
+    mat[r][c] = 1;
 }
 
 vector<string> findPath(vector<vector<int>> &mat ){
