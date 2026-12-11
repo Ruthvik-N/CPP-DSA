@@ -3,7 +3,7 @@
 using namespace std;
 
 
-// Overall Time Complexity --> 0(8^(n*n))
+// Overall Time Complexity --> 0(n^2)
 bool validHelper(vector<vector<int>> & grid,int r, int c , int n , int expVal){
      
     if (r < 0 || c < 0 || r >= n || c >= n || grid[r][c] != expVal)  return false;
